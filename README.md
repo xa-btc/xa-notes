@@ -49,3 +49,7 @@ cargo test --locked
 ```
 
 Artcraft’s native Rust applications provided the desktop reference. LeanRea was used to examine Artcraft’s public materials. [Artcraft](https://getartcraft.com/) · [LeanRea](https://github.com/aicodeking/leanrea)
+
+## License
+
+[AGPL-3.0-or-later](LICENSE)
