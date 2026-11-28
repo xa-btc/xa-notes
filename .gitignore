@@ -1,0 +1,35 @@
+# Unlisted files stay local, including files added later inside public directories.
+# Review each new source file or screenshot before adding its exact path here.
+*
+!/.gitignore
+!/README.md
+!/Cargo.toml
+!/Cargo.lock
+!/build.rs
+!/1.Build.py
+
+!/src/
+!/src/actions.rs
+!/src/files.rs
+!/src/find.rs
+!/src/folding.rs
+!/src/history.rs
+!/src/library.rs
+!/src/links.rs
+!/src/main.rs
+!/src/paragraph.rs
+!/src/pictures.rs
+!/src/ribbon.rs
+
+!/resources/
+!/resources/xa-notes.ico
+!/resources/xa-notes-icon.png
+
+!/tools/
+!/tools/make_icon.ps1
+
+!/docs/
+!/docs/user-guide.md
+!/docs/screenshots/
+!/docs/screenshots/notebook.png
+!/docs/screenshots/code-view.png
